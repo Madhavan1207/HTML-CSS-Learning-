@@ -1,0 +1,11 @@
+div{
+    height: 150px;
+    width: 250px;
+    background-image: url("Tortoise_pic.jpg");
+    background-size: cover;
+    color: white;
+    position: fixed;
+    right: opx;
+    bottom: 300px;
+    z-index: -1;
+}

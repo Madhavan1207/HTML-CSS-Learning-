@@ -1,0 +1,34 @@
+ul{
+    background-color: pink;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+
+}
+
+a{
+    text-decoration: none;
+    color:black;
+    color: red;
+}
+
+li{
+    list-style-type: none;
+}
+
+#outer{
+    height: 400px;
+    width: 400px;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: center;  /*align items acroos the main axis*/
+    align-items: center;  /*align items acroos the cross axis*/
+}
+
+#inner{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    /* align-self: flex-end; */
+}
